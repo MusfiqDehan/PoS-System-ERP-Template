@@ -1,9 +1,9 @@
 <div align="center">
 
-# 🛒 GeekPOS — Frontend
+# 🛒 E Commerce Order Assistant — Frontend
 
 **A commercial Admin / Point-of-Sale (POS) dashboard UI**
-Built on **Next.js 15** (App Router) + **React 19** · based on the *DreamsPOS* template
+Built on **Next.js 15** (App Router) + **React 19** · based on the *E Commerce Order Assistant* template
 
 </div>
 
@@ -505,7 +505,7 @@ it("loads products from the API", async () => {
 
 ```mermaid
 graph TD
-    U["Users<br/>acme.geekpos.com · *.geekpos.com"] --> DNS["DNS (wildcard) → VPS IP"]
+    U["Users<br/>acme.E Commerce Order Assistant.com · *.E Commerce Order Assistant.com"] --> DNS["DNS (wildcard) → VPS IP"]
     DNS --> NG["Nginx (reverse proxy + TLS)<br/>Let's Encrypt wildcard"]
     subgraph VPS["Contabo VPS — Docker Compose"]
       NG --> FE["Next.js (server runtime)"]
@@ -531,6 +531,6 @@ graph TD
 
 <div align="center">
 
-*Based on the DreamsPOS template by Dreams Technologies · Adapted as the GeekPOS SaaS front-end.*
+*Based on the E Commerce Order Assistant template by Dreams Technologies · Adapted as the E Commerce Order Assistant SaaS front-end.*
 
 </div>

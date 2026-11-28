@@ -34,7 +34,7 @@ export default function SigninThreeComponent () {
                         <div className="login-userheading">
                           <h3>Sign In</h3>
                           <h4>
-                            Access the Dreamspos panel using your email and
+                            Access the E Commerce Order Assistant panel using your email and
                             passcode.
                           </h4>
                         </div>
@@ -152,7 +152,7 @@ export default function SigninThreeComponent () {
                   </form>
                 </div>
                 <div className="my-4 d-flex justify-content-center align-items-center copyright-text">
-                  <p>Copyright © 2025 DreamsPOS</p>
+                  <p>Copyright © 2026 E Commerce Order Assistant</p>
                 </div>
               </div>
             </div>

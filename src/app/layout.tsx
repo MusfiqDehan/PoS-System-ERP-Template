@@ -9,16 +9,15 @@ import "../style/fonts/feather/css/iconfont.css";
 import BootstrapJs from "../components/bootstrap-js/bootstrapjs";
 
 export const metadata = {
-  title: "Dreams POS - Inventory Management & Admin Dashboard Template",
+  title: "E Commerce Order Assistant",
   description:
-    "Dreams POS is a powerful Bootstrap-based Inventory Management Admin Template designed for businesses, offering seamless invoicing, project tracking, and estimates.",
+    "E Commerce Order Assistant is a POS and ERP system for managing orders, inventory, invoicing and sales.",
   keywords:
-    "inventory management, admin dashboard, bootstrap template, invoicing, estimates, business management, responsive admin, POS system",
-  author: "Dreams Technologies",
+    "e commerce, order management, inventory management, POS system, ERP, invoicing, cosmetics, ladies clothing",
   icons: {
     icon: "favicon.png",
-    shortcut: "favicon.png", // Add shortcut icon for better support
-    apple: "favicon.png", // Optional: for Apple devices (place in `public/`)
+    shortcut: "favicon.png",
+    apple: "favicon.png",
   },
 };
 
